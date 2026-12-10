@@ -12,6 +12,3 @@
 .editorconfig text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
-
-# Preserve reviewed snapshot bytes so the recorded build hash remains verifiable.
-snapshots/TrayKeeper-0.2.10-phase2.9.3-weak-reference-mapping-preview/TrayKeeper-0.2.10-phase2.9.3-weak-reference-mapping-preview.wh.cpp -text -eol
